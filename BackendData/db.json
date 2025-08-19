@@ -1,0 +1,206 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Tanvi: The Great",
+      "genre": "Drama",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@like_202006280402.png,lx-24,ly-617,w-29,l-end:l-text,ie-OC44SyBMaWtlcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end:l-text,ie-UFJPTU9URUQ%3D,co-FFFFFF,bg-DC354B,ff-Roboto,fs-20,lx-N16,ly-12,lfo-top_right,pa-12_14_12_14,r-6,l-end/et00440977-jlzhhfkakw-portrait.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Ekka",
+      "genre": "Crime/Drama",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@like_202006280402.png,lx-24,ly-617,w-29,l-end:l-text,ie-NDcuN0sgTGlrZXM%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00420551-qtmnxushvx-portrait.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Saiyaara",
+      "genre": "Drama",
+      "seats": 60,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@like_202006280402.png,lx-24,ly-617,w-29,l-end:l-text,ie-MzIyLjdLIExpa2Vz,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00447951-kdzpgwsjte-portrait.jpg"
+    },
+    {
+      "id": "4",
+      "title": "F1: The Movie",
+      "genre": "Action/Sports",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OS41LzEwICA5Ny43SyBWb3Rlcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00403839-mjfgpwurbn-portrait.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Jurassic World: Rebirth",
+      "genre": "Sci-Fi/Adventure",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-Ny41LzEwICA0OS45SyBWb3Rlcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00432498-tgbdztungl-portrait.jpg"
+    },
+    {
+      "id": "6",
+      "title": "I Know What You Did",
+      "genre": "Horror/Thriller",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@like_202006280402.png,lx-24,ly-617,w-29,l-end:l-text,ie-OC45SyBMaWtlcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00442983-edfkbgvsek-portrait.jpg"
+    },
+    {
+      "id": "7",
+      "title": "SuperMan",
+      "genre": "Action/Thriller",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OC4yLzEwICAyNi41SyBWb3Rlcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00397464-wwmrmxurzm-portrait.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Avatar: Fire and Ash",
+      "genre": "Action/Adventure",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-MTksIERlYyAyMDI1,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00407893-grlrllabxa-portrait.jpg"
+    },
+    {
+      "id": "9",
+      "title": "War 2",
+      "genre": "Action/Thriller",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-MTQsIEF1ZyAyMDI1,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00356501-fyfkkbscfw-portrait.jpg"
+    },
+    {
+      "id": "10",
+      "title": "Coolie",
+      "genre": "Action/Thriller",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-MTQsIEF1ZyAyMDI1,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00395817-mamtgxtfel-portrait.jpg"
+    },
+    {
+      "id": "11",
+      "title": "Kingdom",
+      "genre": "Action/Drama",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-MzEsIEp1bCAyMDI1,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00433664-akgwbsngxe-portrait.jpg"
+    },
+    {
+      "id": "12",
+      "title": "Toxic",
+      "genre": "Action/Thriller",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-MTksIE1hciAyMDI2,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00378770-fshzjevtnf-portrait.jpg"
+    },
+    {
+      "id": "13",
+      "title": "Flask",
+      "genre": "Comedy/Drama",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-MTgsIEp1bCAyMDI1,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00451362-vcjhbnqbbd-portrait.jpg"
+    },
+    {
+      "id": "14",
+      "title": "Bring Her Back",
+      "genre": "Horror/Thriller",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-MSwgQXVnIDIwMjU%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00437794-qtedelzyhq-portrait.jpg"
+    },
+    {
+      "id": "15",
+      "title": "The Conjuring: Last Rites",
+      "genre": "Horror/Thriller",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-NSwgU2VwIDIwMjU%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00445371-leapgavlts-portrait.jpg"
+    },
+    {
+      "id": "16",
+      "title": "Holy Ghost",
+      "genre": "Horror/Thriller/Action",
+      "seats": 70,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-MSwgQXVnIDIwMjU%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00450714-huzhsduvjl-portrait.jpg"
+    }
+  ],
+  "sports": [
+    {
+      "id": "1",
+      "title": "Chess Championship (Online)-Kids Special",
+      "genre": "Chess",
+      "seats": 100,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U3VuLCAyNyBKdWwgb253YXJkcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00443867-lclhhxecph-portrait.jpg",
+      "stadium": " M Chinnaswamy stadium"
+    },
+    {
+      "id": "2",
+      "title": "Run for Fitness Marathon - Get Medal",
+      "genre": "5k",
+      "seats": 15000,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U3VuLCAyNyBKdWwgb253YXJkcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00444592-qhbqunyvkt-portrait.jpg",
+      "stadium": "Kanteerava stadium "
+    },
+    {
+      "id": "3",
+      "title": "Rook Took Chess Puzzle Championship",
+      "genre": "Chess",
+      "seats": 3500,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAyNiBKdWw%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00453248-cnbcyfgcms-portrait.jpg",
+      "stadium": " M Chinnaswamy stadium"
+    },
+    {
+      "id": "4",
+      "title": "Rook Took Chess Puzzle Championship",
+      "team": "Marathon",
+      "genre": 1500,
+      "img": "Rook Took Chess Puzzle Championship",
+      "stadium": "Kanteerava stadium "
+    },
+    {
+      "id": "5",
+      "title": "Cricket",
+      "genre": "KKR vs RCB",
+      "seats": 34999,
+      "img": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAyIEF1Zw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00454276-bymghqjcef-portrait.jpg",
+      "stadium": " M Chinnaswamy stadium"
+    }
+  ],
+  "booking": [
+    {
+      "id": "fc10",
+      "name": "Hithesh K S",
+      "email": "kshithesh28@gmail.com",
+      "phone": "07795266211",
+      "seats": 1,
+      "type": "sports",
+      "refId": "5",
+      "title": "Cricket"
+    },
+    {
+      "id": "0eff",
+      "name": "Hithesh K S",
+      "email": "kshithesh28@gmail.com",
+      "phone": "07795266211",
+      "seats": 10,
+      "type": "movies",
+      "refId": "3",
+      "title": "Saiyaara"
+    }
+  ],
+  "users": [
+    {
+      "id": "f6a1",
+      "name": "Hithesh K S",
+      "email": "kshithesh28@gmail.com",
+      "password": "11111"
+    },
+    {
+      "id": "b886",
+      "name": "Sakshi",
+      "email": "sakshi08@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "613e",
+      "name": "Lithin ",
+      "email": "lithin@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "88e8",
+      "name": "jeevith",
+      "email": "j@gmail.com",
+      "password": "12345"
+    }
+  ]
+}
